@@ -1,0 +1,6 @@
+{
+  "name": "Keystone Auth",
+  "description": "Secure authentication portal and JWT API console with bcrypt password hashing and protected REST endpoints.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
